@@ -19,7 +19,7 @@ function Resultado({resultado}){
                     </tr>
                 </thead>
                 <tbody className="tableBody">
-                    <tr>{TabelaIMC(resultado)}</tr>
+                    <tr>{TabelaImc(resultado)}</tr>
                 </tbody>
             </table>
         </>
