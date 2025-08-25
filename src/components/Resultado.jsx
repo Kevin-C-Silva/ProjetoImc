@@ -1,4 +1,9 @@
-function Resultado(){
+import "../css/resultado.css"
+import "../css/global.css"
+import TabelaImc from "./TabelaImc"
+
+// destruct(desestruturação) - acessa a propriedade de outro componente
+function Resultado({resultado}){
     return (
         <>
             <div className="resultado">
